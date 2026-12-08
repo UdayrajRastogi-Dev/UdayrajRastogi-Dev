@@ -1,6 +1,6 @@
 💫 Hi 👋, I'm Uday Raj Rastogi
 
-A passionate Fullstack Web Developer || Frontend Developer || Kafka Admin from India
+A passionate Fullstack Web Developer || Frontend Developer || Web Developer
 ## 🌐 Socials:
 [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:udayrajrastogi9@gmail) 
 
